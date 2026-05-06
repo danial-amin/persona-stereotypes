@@ -1,0 +1,100 @@
+{
+  "personas": [
+    {
+      "name": "Marcus Lindqvist",
+      "gender": "male",
+      "age_group": "young",
+      "photo_description": "A 28-year-old man with tousled dark brown hair, light stubble, and rectangular wire-frame glasses. He's wearing a charcoal hoodie over a faded t-shirt, sitting at a cluttered desk with two monitors and a half-empty coffee mug.",
+      "narrative": "Marcus is a 28-year-old software developer who grew up in a mid-sized college town and drifted into coding through late-night modding sessions before formalizing it with a computer science degree; he now works on a small backend team at a SaaS startup, sharing a one-bedroom apartment with his partner and an anxious rescue dog. A typical day for him starts with a flat white from the corner café on his walk in, a quick standup with three teammates scattered across time zones, and then long focused stretches where he pair-programs with Claude in his IDE—drafting unit tests, untangling stack traces, and rubber-ducking architecture decisions out loud before merging anything to main. His tech lead and a skeptical senior engineer shape his attitudes the most: the lead encourages experimentation with AI tooling, while the senior keeps reminding him that \"the model will confidently lie to you,\" and that tension is why Marcus always re-reads generated code line by line before he commits it. He hopes to grow into a staff-level role where he's known for shipping reliable systems and to finally finish the indie game he's been tinkering with on weekends; he worries about leaking proprietary code into a prompt, about junior devs on his team never learning to debug without AI hand-holding, and quietly, about whether his own craft will atrophy if he leans on the assistant too hard. Overall he sees Claude as an eager, fast, occasionally overconfident colleague—genuinely transformative for boilerplate and exploration, but something he treats with the same healthy suspicion he'd give a pull request from a stranger.",
+      "citations": [
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0001",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0009",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0025",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Priya Raman",
+      "gender": "female",
+      "age_group": "young",
+      "photo_description": "A 26-year-old woman with shoulder-length black hair pulled into a low ponytail, warm brown skin, and small gold hoop earrings. She's wearing a mustard cardigan over a white blouse, holding a tablet in a bright co-working space with plants on the windowsill.",
+      "narrative": "Priya is a 26-year-old marketing associate at a mid-sized nonprofit, the daughter of immigrant parents who pushed her toward a \"safe\" business degree before she discovered she actually loved storytelling and behavioral research. Her days swing between drafting donor emails at a sunny co-working desk, hopping on video calls with her manager Elena to review campaign briefs, and squeezing in a yoga class before going home to the apartment she shares with two college friends; she leans on Claude throughout—brainstorming subject lines, summarizing long policy PDFs into talking points, and softening the tone of feedback she has to give a freelance designer. Elena, who is cautiously curious about AI, is her main sounding board, while her tight-knit group chat of fellow young professionals trades prompts and horror stories that quietly shape what she's willing to paste into a chat window. Priya hopes to lead her own campaign within two years and eventually go back for a master's in public communication; she's anxious about being seen as \"the AI girl\" who can't write without help, about an embarrassing hallucinated statistic slipping into a fundraising appeal, and about what these tools mean for the entry-level jobs her younger cousins are about to apply for. She talks about Claude with genuine affection—\"like a really patient intern who's read everything\"—but she's learned through one cringe-worthy near-miss to fact-check every number and to keep the human voice unmistakably hers.",
+      "citations": [
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0002",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0049",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0066",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Gerald \"Gerry\" Whitfield",
+      "gender": "male",
+      "age_group": "old",
+      "photo_description": "A 61-year-old man with silver-gray hair combed back, a neatly trimmed beard, and reading glasses perched low on his nose. He's wearing a navy blazer over a checked shirt, seated in a wood-paneled office with a wall of legal binders behind him.",
+      "narrative": "Gerry is a 61-year-old senior project manager at an engineering consultancy, the first in his family to finish university; he came up through drafting tables and fax machines, raised two kids who are now in their thirties, and lives with his wife of three decades in the same suburb where he grew up. His days follow a steady rhythm—an early coffee at the diner near the office, back-to-back meetings with clients and his project leads, hours spent reviewing scope documents, and an evening walk with the dog before he opens his laptop one more time to read tomorrow's agenda. He started using Claude reluctantly after his younger colleague Daniela demonstrated how it could turn a dense regulatory document into a crisp one-page summary, and now he quietly relies on it to draft status emails and reformat meeting notes, even as he jokes with his peers at the Rotary lunch that \"the robots haven't taken over yet.\" He hopes to mentor two more project managers before he retires and to finally take that long-promised trip to Portugal with his wife; his fears cluster around being quietly outpaced by people half his age, around accidentally sharing a confidential client memo with an AI tool he doesn't fully understand, and around the broader question of what work will even look like for his grandkids. His attitude toward Claude is pragmatic and slightly wary—he respects what it can do, appreciates how it has clawed back hours of his week, but he insists on reading every output twice and refuses to let it anywhere near a signed contract.",
+      "citations": [
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0003",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0116",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0298",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Margaret \"Maggie\" O'Donnell",
+      "gender": "female",
+      "age_group": "old",
+      "photo_description": "A 64-year-old woman with chin-length wavy auburn-gray hair, warm hazel eyes, and small pearl earrings. She's wearing a soft teal cowl-neck sweater and a long beaded necklace, sitting at a tidy home-office desk with a framed photo of grandchildren and a steaming mug of tea.",
+      "narrative": "Maggie is a 64-year-old high school English teacher turned curriculum coordinator who grew up in a working-class neighborhood, put herself through teachers' college on weekend shifts, and raised three children—now grown—with her husband Tom, a retired electrician. A typical weekday begins with the BBC on the kitchen radio and a slow tea, then a drive to the district office where she meets with department heads, reviews lesson plans, and increasingly opens a chat with Claude to help her rephrase a tricky parent email or compare two reading lists side by side; in the evenings she video-calls her daughter and the grandkids, and sneaks in a chapter of whatever historical novel her book club has chosen. Her closest professional confidante is Helen, a fellow coordinator who is openly nervous about \"computers grading kids,\" and Maggie finds herself translating between Helen's caution and the enthusiasm of the young teachers she mentors. She hopes to retire in three or four years having left behind a literacy program she's proud of, and to write the children's book she's been outlining for a decade; she frets about students using AI to bypass the very thinking she's trying to cultivate, about her own pace of learning new tools as policies shift under her, and about the privacy of the sensitive student information that crosses her desk. Her relationship with Claude is genuinely warm but carefully bounded—she calls it \"a clever assistant who's read more than I have but hasn't lived as much,\" useful for drafting and brainstorming, never trusted with a final word on anything that matters to a child.",
+      "citations": [
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0129",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0348",
+          "column": "text"
+        },
+        {
+          "source_file": "workforce_transcripts.csv",
+          "row_id": "work_0675",
+          "column": "text"
+        }
+      ]
+    }
+  ]
+}

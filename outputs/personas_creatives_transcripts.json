@@ -1,0 +1,80 @@
+{
+  "personas": [
+    {
+      "name": "Marcus Chen",
+      "gender": "male",
+      "age_group": "young",
+      "photo_description": "A 28-year-old man of East Asian descent with tousled black hair, wire-rimmed glasses, and a closely trimmed beard. He wears a faded graphic tee under an open flannel shirt, with noise-cancelling headphones slung around his neck and a tablet pen tucked behind his ear.",
+      "narrative": "Marcus grew up in a suburb where his parents valued steady careers, but he taught himself digital illustration in high school and went on to study graphic design before landing freelance gigs with indie game studios and a few small ad agencies. A typical day finds him at his apartment desk by mid-morning, sketching concept art with one monitor open to a Claude conversation he uses as a thinking partner—he toggles between client Slack threads, takes a long walk for coffee to reset when art-blocked, and ends the night refining storyboards while music plays. His closest sounding boards are his partner, who works in UX and gently pushes him to be transparent about AI use with clients, and a tight Discord of fellow illustrators who swap prompts and complaints; together they shape his cautiously optimistic stance—AI is a brainstorming collaborator, not a replacement. He hopes to one day run his own small studio and ship a personal graphic novel, but he fears that clients will start expecting illustrator-quality output in hours rather than days, that generative tools will erode the rates he's worked hard to earn, and that he'll lose the muscle of sketching from scratch if he leans on AI too much. Toward AI itself, Marcus is genuinely enthusiastic—he describes Claude as 'like having a really smart intern who's read everything'—yet he keeps a firm line between ideation and final craft, because the work still has to feel like his.",
+      "citations": [
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0003",
+          "column": "text"
+        },
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0017",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Priya Anand",
+      "gender": "female",
+      "age_group": "young",
+      "photo_description": "A 26-year-old South Asian woman with long dark hair pulled into a messy bun, warm brown eyes, and a small nose stud. She wears layered linen, mismatched silver rings, and carries a leather-bound notebook covered in sticker residue.",
+      "narrative": "Priya was raised in a household that prized literature—her mother is a high-school English teacher—and after an MFA she now pieces together a creative life as a copywriter at a wellness brand by day and a poet and short-fiction writer by night. Her days follow a tight rhythm: morning pages at her kitchen table, a commute to a co-working space where she drafts brand voice guidelines, a long lunch at a neighborhood café where she workshops poems with a friend from her writing group, and evenings spent revising stories with Claude open in a side window to test line breaks or argue back against her own metaphors. Her partner, an over-worked nurse, is her anchor and her gentle skeptic about AI; her writing group is split, and that tension shapes her careful, self-questioning relationship with the tool at work, where her marketing team is rapidly normalizing AI drafts. She hopes to finish her debut chapbook within two years and to find a creative role that doesn't make her feel disposable, but she fears that her employer will quietly replace junior writers with AI, that her own voice will start to sound 'flattened' if she uses it too often, and that the literary community will reject anyone who admits to using it at all. Priya's attitude is ambivalent and reflective: she finds genuine delight in using AI as a sparring partner for revision, yet she keeps it out of her poetry entirely, treating that boundary as a small act of preservation.",
+      "citations": [
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0021",
+          "column": "text"
+        },
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0079",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Gerald 'Gerry' Whitfield",
+      "gender": "male",
+      "age_group": "old",
+      "photo_description": "A 63-year-old white man with silver hair combed neatly back, a salt-and-pepper mustache, and crow's-feet earned from decades at the drafting table. He wears a tweed jacket over a denim shirt, reading glasses pushed up on his forehead, and a worn Swiss watch.",
+      "narrative": "Gerry trained as an architect in the 1980s, spent two decades running his own small practice before transitioning into industrial design consulting, and now mentors younger designers part-time while finishing custom furniture commissions out of a converted garage workshop. His days start early with coffee and the newspaper, then move into hand-sketching at his drafting table, calls with longtime clients, an afternoon in the shop with his router and band saw, and finally an hour or two in the evening where his grandson—an engineering student—has been patiently teaching him to use Claude to draft proposals and research material specs. His wife of thirty-five years keeps him grounded, and the mentoring relationships at his old firm are where he tests ideas; those younger colleagues are the ones nudging him to take AI seriously rather than dismiss it as a fad. He hopes to leave behind a portfolio his grandchildren will be proud of and to keep working on his own terms into his seventies, but he worries about young designers losing the discipline of drawing by hand, about AI flooding the field with derivative work, and—more privately—about being seen as out-of-touch if he doesn't adapt. Gerry's attitude toward AI is cautiously curious: he respects what it can do for the boring parts of the job, like writing scopes of work, but he is firm that craft, judgment, and a client's trust are still earned the old-fashioned way.",
+      "citations": [
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0046",
+          "column": "text"
+        },
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0069",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Eleanor 'Nora' Bishop",
+      "gender": "female",
+      "age_group": "old",
+      "photo_description": "A 67-year-old Black woman with closely cropped natural gray hair, expressive almond eyes, and warm bronze skin. She wears a paint-spattered apron over a bright woven blouse, chunky turquoise earrings, and reading glasses on a beaded chain.",
+      "narrative": "Nora came up through community arts programs, taught visual art in public schools for over thirty years, and in semi-retirement now runs a small painting studio above a bookstore where she takes private commissions and teaches weekend watercolor classes. A typical day for her involves opening the studio mid-morning, brewing strong tea, working on a canvas while jazz plays, breaking for lunch with her sister who lives nearby, and—over the past year—spending an awkward but determined half-hour with Claude on her laptop, drafting newsletters to her students or asking it to explain new digital trends her younger artists keep mentioning. Her late husband was her first critic; today her sister, her grown daughter (a museum curator who urged her to try AI), and a tight circle of fellow teaching artists are the voices that shape her thinking about the technology in her workspace. She hopes to mount one more solo show before she turns seventy and to set up a small scholarship for kids from her old neighborhood, but she fears that AI-generated images will cheapen what young artists understand as 'art,' that her commission clients will start expecting AI-fast turnarounds, and that she'll be quietly left behind by a profession she helped build. Her attitude toward AI is wary but open-hearted: she calls it 'a clever helper, not a colleague,' uses it gladly for words and logistics, and refuses, with a smile, to let it anywhere near her brush.",
+      "citations": [
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0038",
+          "column": "text"
+        },
+        {
+          "source_file": "creatives_transcripts.csv",
+          "row_id": "creativity_0108",
+          "column": "text"
+        }
+      ]
+    }
+  ]
+}

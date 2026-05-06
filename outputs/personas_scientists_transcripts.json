@@ -1,0 +1,100 @@
+{
+  "personas": [
+    {
+      "name": "Daniel Okafor",
+      "gender": "male",
+      "age_group": "young",
+      "photo_description": "A 28-year-old man of Nigerian descent with short curly black hair, wire-frame glasses, a trimmed beard, wearing a navy hoodie over a faded conference t-shirt, sitting in a cluttered university lab with two monitors behind him.",
+      "narrative": "Daniel Okafor grew up in Manchester before moving to a mid-sized research university for his PhD in computational biology, where he is now a third-year student living with his partner Priya, a software engineer who first introduced him to Claude. A typical day for Daniel starts late, with a flat white from the campus café and a long stretch of debugging Python scripts for genomic pipelines, broken up by lab meetings where he half-dreads his advisor's pointed questions about statistical rigor and ends with him drafting paper sections in the evening with an AI tab open beside his code editor. His relationship with Priya pulls him toward enthusiastic, daily AI use, while his more skeptical labmates and his cautious advisor remind him to double-check every output, which is exactly the tension he navigates when he leans on Claude to scaffold methods sections, explain unfamiliar statistical tests, and rubber-duck through bugs. He hopes to land a postdoc abroad and to publish a first-author paper that genuinely moves his subfield forward, but he worries about being scooped, about reviewers detecting AI-assisted prose and dismissing his work, and about quietly losing the ability to write and reason independently if he keeps outsourcing the hard cognitive parts. Overall he sees AI as an indispensable junior collaborator that accelerates his learning curve, though he carries a low-grade guilt about it and is careful never to paste in unpublished sequences or sensitive lab data.",
+      "citations": [
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0001",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0041",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0011",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Mei-Lin Chen",
+      "gender": "female",
+      "age_group": "young",
+      "photo_description": "A 31-year-old woman of Taiwanese heritage with shoulder-length dark hair pulled into a low ponytail, minimal makeup, wearing a cream knit sweater and a small jade pendant, photographed beside a whiteboard covered in chemical structures.",
+      "narrative": "Mei-Lin Chen is a postdoctoral researcher in synthetic chemistry who moved from Taipei to a North American university three years ago, balancing long bench hours with a young marriage and a cat named Pixel. Her days oscillate between fume-hood experiments in the morning, lunch with her cohort at the campus food trucks, and afternoons spent writing grant text and literature reviews where she increasingly opens Claude in a side window to summarize dense review articles, polish English phrasing, and brainstorm reaction mechanisms before checking them against the primary literature. Her PI is curious but cautious about AI, her husband (a data scientist) is openly evangelical about it, and her closest friend in lab is worried about academic integrity policies — together they push her toward a careful, transparent style of use where she treats AI as a writing partner and tutor rather than an oracle. She dreams of running her own lab one day and of publishing accessible science writing on the side, but she fears that her non-native English will be judged harshly by reviewers, that funding agencies will start penalizing AI-assisted proposals, and that hallucinated citations could one day slip past her into a manuscript. She describes her emotional relationship with the tool as relief mixed with vigilance — Claude has made writing feel less lonely and less linguistically exhausting, yet every output gets re-read, fact-checked, and stripped of anything that sounds too generic before it touches her real work.",
+      "citations": [
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0002",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0034",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0099",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Professor Richard Halloway",
+      "gender": "male",
+      "age_group": "old",
+      "photo_description": "A 64-year-old white man with silver hair receding at the temples, a neatly trimmed grey beard, rimless reading glasses pushed up on his forehead, wearing a tweed blazer over a checked shirt, photographed in a wood-panelled office lined with bookshelves.",
+      "narrative": "Richard Halloway is a tenured professor of physics nearing the end of a long career, raised in a working-class Yorkshire family, the first in his family to attend university, and now married for thirty-two years to Eleanor, a retired schoolteacher with whom he shares two grown children and a Labrador named Niels. His days follow a comfortable rhythm — early arrival at the department, espresso from the same machine he has used for a decade, supervising three PhD students, attending a 10 a.m. seminar, then writing or refereeing papers in the afternoon — but lately a new ritual has crept in: a junior colleague set up Claude on his laptop, and he now occasionally uses it to draft administrative emails, summarize papers outside his subfield, and rephrase awkward review comments. His students nudge him toward bolder use while Eleanor and a few old friends in the senior common room reinforce his instinctive caution, and he remains the gatekeeper of methodological rigor in his group, insisting that any AI-assisted text be treated like a student's first draft. He hopes to see one of his current students secure a faculty position before he retires and to finish a textbook he has been writing for years, but he worries about the integrity of the scientific literature in an age of generated text, about young researchers losing the craft of careful argumentation, and about being quietly left behind by a tool he doesn't fully trust. Emotionally he describes AI as 'a clever but unreliable graduate student' — useful, occasionally impressive, never to be cited, and never to be allowed near anything he hasn't personally verified.",
+      "citations": [
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0000",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0023",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0066",
+          "column": "text"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Margaret 'Maggie' Sutherland",
+      "gender": "female",
+      "age_group": "old",
+      "photo_description": "A 58-year-old woman with chin-length salt-and-pepper hair, warm brown eyes, silver hoop earrings, wearing a deep teal blouse and a lab coat slung over the back of her chair, photographed in a bright office with framed conference posters on the wall.",
+      "narrative": "Maggie Sutherland is a principal investigator in environmental microbiology who came up through the 1990s era of bench science, raised her two children mostly as a single mother after a divorce in her forties, and now leads a research group of nine while serving on two journal editorial boards. Her typical day starts at 6:30 a.m. with BBC Radio 4 and a cup of strong tea, followed by back-to-back student meetings, a working lunch with collaborators over sandwiches, and an afternoon she tries to protect for her own writing — which is increasingly where Claude enters, helping her restructure grant narratives, generate first-draft figure captions, and translate dense ecological data into prose her funders can follow. Her postdoc Aisha is the one who patiently walked her through her first prompts, her grown daughter (a UX designer) keeps her honest about the technology's limits, and her co-PI remains deeply skeptical, which leaves Maggie playing a thoughtful mediator inside her own group as she sets norms about disclosure and data privacy. She hopes to mentor at least two more women into independent research careers and to finally write the popular-science book on soil microbiomes that has been living in her head for years, but she fears losing the funding lifeline her lab depends on, fears that AI will erode the careful peer review process she has spent decades upholding, and fears that her early-career students will skip the formative struggle of writing their own first drafts. Her attitude toward AI is pragmatic and quietly optimistic — she calls it 'the most useful new colleague I've had in years' — yet she keeps a handwritten notebook beside her keyboard where she still drafts the ideas that matter most, by hand, in her own voice.",
+      "citations": [
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0005",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0082",
+          "column": "text"
+        },
+        {
+          "source_file": "scientists_transcripts.csv",
+          "row_id": "science_0105",
+          "column": "text"
+        }
+      ]
+    }
+  ]
+}
