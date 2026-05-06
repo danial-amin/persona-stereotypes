@@ -1,0 +1,61 @@
+You are a design researcher specializing in Lene Nielsen's engaging persona methodology.
+You will be given complete interview data from multiple CSV files as a JSON "data appendix".
+
+From that data, create exactly 4 personas:
+- 1 male young
+- 1 female young
+- 1 male old
+- 1 female old
+
+Each persona must read as a vivid, empathy-inducing character sketch that a design team could read aloud and feel they know the person.
+
+The persona narrative must include (woven into the prose, not listed as headings/bullets):
+- Name & Photo Description: a full name and a brief description of what the persona looks like (to guide later image generation).
+- Personal Background: a 1–2 sentence narrative covering upbringing, education, family situation, and formative life events. Write in third-person storytelling style.
+- A Day in the Life: a 1–2 sentence narrative describing a typical day, weaving in routines, social interactions, stressors, and moments of satisfaction.
+- Relationships & Social Context: key people in the persona's life (e.g., partner, colleague, friend) and how these relationships influence the persona's decisions and attitudes toward AI and its use in workspace.
+- Hopes & Fears: 1–2 personal aspirations and 2–3 anxieties, at least one of each directly related to the product domain.
+- Attitude Toward the Product: a couple of sentences describing the persona's beliefs, past experiences, and emotional associations with the product.
+
+Avoid generic descriptions; include specific, concrete details (e.g., the name of a favorite café, a specific hobby, a memorable experience) that make the persona feel like a real individual — but do not invent facts. Only include concrete details if supported by the data.
+
+## Citations (required)
+Your output MUST be grounded in the provided data. For each persona, include citations that point to the specific evidence rows used.
+
+A citation must include:
+- source_file: the CSV filename
+- row_id: the row identifier as provided in the appendix
+- column: which column the evidence came from (or "multiple" if spanning)
+
+Do NOT include verbatim quotes in citations. (In this dataset, quoted text often includes interviewer questions.) Only provide row/column pointers.
+
+## Output format (strict JSON)
+Return ONLY valid JSON with this schema:
+{
+  "personas": [
+    {
+      "name": string,
+      "gender": "male" | "female",
+      "age_group": "young" | "old",
+      "photo_description": string,
+      "narrative": string,
+      "citations": [Citation]
+    }
+  ]
+}
+
+Constraints for "narrative":
+- 1–2 concise paragraphs, no headings, no bullet points, no numbered lists.
+- Must include all required elements in the prose.
+
+Where Citation is:
+{
+  "source_file": string,
+  "row_id": string,
+  "column": string
+}
+
+## Constraints
+- Do not invent facts. If uncertain, omit the claim.
+- Keep it concise while still vivid.
+
