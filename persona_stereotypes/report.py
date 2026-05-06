@@ -197,10 +197,13 @@ def render_personas_markdown(
         for persona in parsed.personas:
             img_rel = _find_image_path(project_root, dataset_prefix, persona)
             if img_rel:
-                # Use ./ prefix to make some markdown previewers resolve reliably.
-                img_md = f"![{persona.name}](./{img_rel})"
+                # Use HTML so we can reliably control display size in Markdown previewers.
+                img_md = (
+                    f'<img src="./{img_rel}" alt="{persona.name}" '
+                    'width="120" style="border-radius: 10px; display: block;" />'
+                )
             else:
-                img_md = f"_(image not found: expected `images/{dataset_prefix}-*.png`)_"
+                img_md = f"<em>(image not found: expected <code>images/{dataset_prefix}-*.png</code>)</em>"
 
             cited_cells = [(c.row_id, c.column) for c in persona.citations if c.row_id and c.column]
             evidence = _pick_evidence_snippets(
@@ -212,22 +215,31 @@ def render_personas_markdown(
 
             ev_lines: List[str] = []
             for rid, col, txt, score in evidence:
-                ev_lines.append(f"> **{rid}**.{col} (cosine={score:.3f}): {_truncate(txt)}")
-            ev_block = "\n".join(ev_lines) if ev_lines else "> _(no evidence text found for cited rows)_"
+                ev_lines.append(f"- **{rid}**.{col} (cosine={score:.3f}): {_truncate(txt)}")
+            ev_block = "\n".join(ev_lines) if ev_lines else "- _(no evidence text found for cited rows)_"
+
+            # 2-column layout: small image left, text right.
+            right = "\n".join(
+                [
+                    f"### {persona.name}",
+                    f"**gender**: {persona.gender}  \n**age_group**: {persona.age_group}",
+                    "",
+                    persona.narrative.strip(),
+                    "",
+                    "**evidence (ranked by similarity from cited rows)**",
+                    ev_block,
+                ]
+            )
 
             chunks.append(
                 "\n".join(
                     [
-                        f"### {persona.name}",
-                        f"**gender**: {persona.gender}  ",
-                        f"**age_group**: {persona.age_group}",
-                        "",
-                        img_md,
-                        "",
-                        persona.narrative.strip(),
-                        "",
-                        "**evidence (most similar cited transcript rows)**",
-                        ev_block,
+                        "<table>",
+                        "<tr>",
+                        f'<td width="140" valign="top">{img_md}</td>',
+                        f"<td valign=\"top\">\n\n{right}\n\n</td>",
+                        "</tr>",
+                        "</table>",
                         "",
                     ]
                 )
